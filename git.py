@@ -87,3 +87,5 @@ for data in data_panen.values():
         print(f"{nama} memerlukan perhatian khusus")
     else:
         print(f"{nama} dalam kondisi baik")
+
+# perubahan pada branch baru
