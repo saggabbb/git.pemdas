@@ -88,4 +88,4 @@ for data in data_panen.values():
     else:
         print(f"{nama} dalam kondisi baik")
 
-# perubahan pada branch baru
+# perubahan berbeda di branch baru
